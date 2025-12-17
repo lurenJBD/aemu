@@ -1,0 +1,6 @@
+---
+Name: aemu
+Bug-Database: https://gitlab.com/aosp-mirror-1/platform/hardware/google/aemu/-/issues
+Bug-Submit: https://gitlab.com/aosp-mirror-1/platform/hardware/google/aemu/-/issues/new
+Repository: https://android.googlesource.com/platform/hardware/google/aemu.git
+Repository-Browse: https://android.googlesource.com/platform/hardware/google/aemu

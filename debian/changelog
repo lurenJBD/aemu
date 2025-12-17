@@ -1,0 +1,9 @@
+aemu (0.1.2+git20251217-1) UNRELEASED; urgency=medium
+
+  [ Bo YU ]
+  * Initial release. (Closes: #1064255)
+
+  [ lurenJBD ]
+  * Snapshot build from git.
+
+ -- lurenJBD <31967654+lurenJBD@users.noreply.github.com>  Wed, 17 Dec 2025 11:56:54 +0000

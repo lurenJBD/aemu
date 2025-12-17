@@ -1,0 +1,28 @@
+#!/bin/sh
+set -e
+
+if [ -n "${DEB_HOST_GNU_TYPE:-}" ]; then
+    CROSS_COMPILE="$DEB_HOST_GNU_TYPE-"
+else
+    CROSS_COMPILE=
+fi
+
+cd "$AUTOPKGTEST_TMP"
+cat > test.c << EOF
+#include <aemu/base/Version.h>
+
+#include <iostream>
+using namespace std;
+
+int main(void)
+{
+
+        bool flag = android::base::Version().isValid();
+        cout << flag << endl;
+        return 0;
+}
+
+
+EOF
+${CROSS_COMPILE}g++ -Wall -o test test.c -laemu-base
+./test
